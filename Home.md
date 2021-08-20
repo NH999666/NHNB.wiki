@@ -1,1 +1,5 @@
-Welcome to the NHNB wiki!
+# 点击进入NH永久地址   
+# 建议收藏保存！！！！
+### [**备用域名-点击进入**](https://b1.nh110.vip/)    
+
+
